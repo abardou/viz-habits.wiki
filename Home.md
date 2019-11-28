@@ -22,4 +22,4 @@ We provide a third visualization as an alternative to the Chord Diagram that we 
 
 # Progress Notebook
 
-[Dedicated wiki page on sketches](https://github.com/abardou/viz-habits/wiki/Progress)
+[Dedicated wiki page on our progress](https://github.com/abardou/viz-habits/wiki/Progress)
