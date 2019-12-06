@@ -25,3 +25,12 @@
 
 # 04/12
 * AppChord first preview
+
+# 05/12
+* Change from AppChord to AppGraph
+* AppGraph first preview
+
+# 06/12
+* App icons scrapping
+* App icons preprocessing
+* AppGraph with icons on nodes
