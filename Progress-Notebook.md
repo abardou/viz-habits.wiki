@@ -28,9 +28,10 @@
 
 # 05/12
 * Change from AppChord to AppGraph
-* AppGraph first preview
+* AppGraph first preview + drag interaction
 
 # 06/12
 * App icons scrapping
 * App icons preprocessing
 * AppGraph with icons on nodes
+* AppGraph mouseover interaction
