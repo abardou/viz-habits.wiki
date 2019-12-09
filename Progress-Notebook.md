@@ -35,3 +35,9 @@
 * App icons preprocessing
 * AppGraph with icons on nodes
 * AppGraph mouseover interaction
+
+# 08/12
+* Radial Tree first preview
+
+# 09/12
+* Beginning of drafting of Document de Cadrage
