@@ -41,3 +41,14 @@
 
 # 09/12
 * Beginning of drafting of Document de Cadrage
+
+# 10/12
+* Radial tree data modelisation
+
+# 11/12
+* Radial tree app icons display
+* Tooltip on app icons : Name of the app
+* Tooltip on the edge between 2 apps : Number of sequences through this edge
+* Mouse over app icons : Highlight the icons and edges of all sequences containing the app
+* Mouse over edges : Highlight the current sequence from the edge source to the children's leaves
+* Edge width depending on the number of sequences through this edge
