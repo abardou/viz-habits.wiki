@@ -53,5 +53,5 @@
 * Mouse over edges : Highlight the current sequence from the edge source to the children's leaves
 * Edge width depending on the number of sequences through this edge
 
-#12/12
+# 12/12
 * Radial tree filters : minimum sequence length range / user choice dropdown
