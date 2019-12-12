@@ -55,3 +55,6 @@
 
 # 12/12
 * Radial tree filters : minimum sequence length range / user choice dropdown
+
+# 12/12 
+* Hugo's Crash Courses on Vue.js.
