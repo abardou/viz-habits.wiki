@@ -52,9 +52,13 @@
 * Mouse over app icons : Highlight the icons and edges of all sequences containing the app
 * Mouse over edges : Highlight the current sequence from the edge source to the children's leaves
 * Edge width depending on the number of sequences through this edge
+* Document de Cadrage finalized
+* Final dataset available
 
 # 12/12
 * Radial tree filters : minimum sequence length range / user choice dropdown
+* Crash Course about Vue.js by Hugo
 
-# 12/12 
-* Hugo's Crash Courses on Vue.js.
+# 14/12
+* Redesign of AppGraph according to final dataset
+* RangeSlider filter available
