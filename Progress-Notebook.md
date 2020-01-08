@@ -62,3 +62,18 @@
 # 14/12
 * Redesign of AppGraph according to final dataset
 * RangeSlider filter available
+
+# 15/12
+* Bugfixes on preprocessing
+* MapFilter able to display data with colors
+
+# 21/12
+* Starting of development of FilterGroup
+* RadialTree under dev
+
+# 04/01
+* Final layout for visualization
+
+# 08/01
+* Logical interactions between components
+* GitHub Pages deployment
