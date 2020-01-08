@@ -18,8 +18,3 @@ This visualization is also useful to analysts and curious users, for the very sa
 ![App Graph](https://github.com/abardou/viz-habits/blob/master/doc/sketches/AppGraph.png)
 
 This visualization follows the same purpose as App Chord. It is an alternative and we do not plan to implement it now because we think App Chord is a better representation, by its circular design which is consistent with the Radial Tree in our second visualization.
-
-# App Graph
-![App Graph](https://github.com/abardou/viz-habits/blob/master/sketches/AppGraph.png)
-
-This visualization follows the same purpose as App Chord. It is an alternative and we do not plan to implement it now because we think App Chord is a better representation, by its circular design which is consistent with the Radial Tree in our second visualization.
