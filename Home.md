@@ -15,10 +15,10 @@ We've built our own dataset with our own data, gathered by the app [App Usage](h
 [Dedicated wiki page on sketches](https://github.com/abardou/viz-habits/wiki/Sketches)
 
 Here are the several sketches we produced at the start of the project. We want to implement two visualizations :
-* A Chord Diagram aiming to represent patterns in the switch of applications
+* A Force Directed Graph aiming to represent patterns in the switch of applications
 * A Radial Tree aiming to represent the most frequent series of apps used without turning the screen off
 
-We provide a third visualization as an alternative to the Chord Diagram that we do not plan to implement for now.
+We provide a third visualization as an alternative to the Graph that we do not plan to implement for now.
 
 # Progress Notebook
 
