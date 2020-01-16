@@ -77,3 +77,27 @@
 # 08/01
 * Logical interactions between components
 * GitHub Pages deployment
+
+# 09/01
+* Activation of MapFilter with checkbox
+* Scale change for RangeSlider
+
+# 11/01
+* Issues 2, 3, 4, 5 done (Map, Graph)
+* Dark Mode
+
+# 12/01
+* Force design enhanced
+* Labels for filter
+* Start the design of the demo site
+
+# 13/01
+* Website design done
+* Tooltip added for filters and visu
+
+# 15/01
+* Dev of RadialTree (Dendogram) for other viz
+
+# 16/01
+* Better document redaction
+* Dendogram to Tidy
